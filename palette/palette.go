@@ -9,7 +9,7 @@ import (
 	"bytes"
 	"fmt"
 
-	"github.com/Hale-Linux/brand"
+	"github.com/HaleLinux/brand"
 )
 
 // Text is the least contrast of anything that can be text, on the background of the window.

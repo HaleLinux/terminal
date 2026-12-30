@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Hale-Linux/terminal/palette"
+	"github.com/HaleLinux/terminal/palette"
 )
 
 func read(t *testing.T, name string) string {

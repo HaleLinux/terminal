@@ -3,7 +3,7 @@ package palette
 import (
 	"math"
 
-	"github.com/Hale-Linux/brand"
+	"github.com/HaleLinux/brand"
 )
 
 // mix lies on the straight way from a to b: 0 is a, 1 is b.

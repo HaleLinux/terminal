@@ -12,7 +12,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Hale-Linux/terminal/internal/shell"
+	"github.com/HaleLinux/terminal/internal/shell"
 )
 
 type fish struct {

@@ -8,8 +8,8 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/Hale-Linux/terminal/internal/shell"
-	"github.com/Hale-Linux/terminal/palette"
+	"github.com/HaleLinux/terminal/internal/shell"
+	"github.com/HaleLinux/terminal/palette"
 )
 
 func main() {
